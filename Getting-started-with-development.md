@@ -13,8 +13,8 @@ Personally I recommend having Saga in a separate folder and then SymLinking the 
 Ghost/
 |– core/
 |– content/
-|   |– /themes/           # Theme folder
-|   |   |– /Casper/       # Default Ghost theme
+|   |– /themes/
+|   |   |– /Casper/
 |   |   |– /Saga/         # Symlinked Saga Folder
 |   |– /apps/                       ↑
 |   |...                         SymLink
