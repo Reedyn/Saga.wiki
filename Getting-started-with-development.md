@@ -16,10 +16,9 @@ Ghost/
 |   |– /themes/           # Theme folder
 |   |   |– /Casper/       # Default Ghost theme
 |   |   |– /Saga/         # Symlinked Saga Folder
-|   |– /apps/ 
-|   |– /data/
-|   |– /images/ 
-|...
+|   |– /apps/                       ↑
+|   |...                         SymLink
+|...                                ↑
 Saga/                     # Saga Project Folder
 |– assets/
 |– sass/
