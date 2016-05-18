@@ -16,9 +16,11 @@ Ghost/
 |   |– /themes/
 |   |   |– /Casper/
 |   |   |– /Saga/         # Symlinked Saga Folder
+|   |   |...
 |   |– /apps/                       ↑
 |   |...                         SymLink
 |...                                ↑
+|
 Saga/                     # Saga Project Folder
 |– assets/
 |– sass/
