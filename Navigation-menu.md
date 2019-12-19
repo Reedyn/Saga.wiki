@@ -2,15 +2,19 @@ The navigation menu at the top right has two ways to display. Either as text or 
 
 The icons are hardcoded and at the moment the following are available:
 
-* Download
-* Facebook
-* GitHub
-* Google+
-* Image
-* Pinterest
-* RSS
-* Steam
-* Twitter
+* **github** 
+* **twitter** 
+* **rss** 
+* **facebook** 
+* **download** 
+* **image** 
+* **tumblr** 
+* **steam** 
+* **googleplus** 
+* **camera** 
+* **email** 
+* **telegram** 
+* **camera** 
 
 They are shown by naming the menu item `ICONNAME-icon` seen in the picture below.
 
